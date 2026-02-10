@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "jyphoto_transfer"
+  site-url: "https://funkstop.github.io/jyphoto_transfer"
+  description: "Copy photos from Google Photos to Dropbox without saving to your local machine"
+  repo-branch: main
+  repo-url: "https://github.com/funkstop/jyphoto_transfer"
