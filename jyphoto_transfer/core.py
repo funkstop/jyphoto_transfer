@@ -93,12 +93,14 @@ def load_config():
 load_config()
 
 
-# %% ../nbs/00_core.ipynb #524347b6
-def _get_scopes():
-    return ('https://www.googleapis.com/auth/photospicker.mediaitems.readonly',
-            'openid', 'https://www.googleapis.com/auth/userinfo.email')
+# %% ../nbs/00_core.ipynb #c1752fc5
+GOOGLE_SCOPES = [ 
+    'https://www.googleapis.com/auth/userinfo.email',
+    'https://www.googleapis.com/auth/photospicker.mediaitems.readonly',
+    'openid'
+]
 
-GOOGLE_SCOPES = _get_scopes()
+# %% ../nbs/00_core.ipynb #524347b6
 # Session storage (in production, use Redis or similar)
 sessions = {}
 picker_session = {}
